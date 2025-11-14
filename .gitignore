@@ -1,0 +1,43 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code / workspace
+.vscode/
+*.code-workspace
+
+# Node
+node_modules/
+
+# Environment
+.env
+
+# Logs
+logs/
+*.log
+
+# Mac
+Icon\r
+
+# Python
+__pycache__/
+*.pyc
+
+# Misc
+.sass-cache/
+*.tmp
+
+# Portable Git for Windows metadata
+.gitconfig
+
+# Ignore npm debug files
+npm-debug.log*
+
+# Ignore local IDE settings
+.idea/
+
+# Ignore system files sometimes present in workspace
+desktop.ini
+
+# Keep README and project files tracked
+!README.md

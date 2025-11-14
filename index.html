@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Studio - All-in-One Design Platform</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-transparent fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-palette me-2"></i>
+                Creative Studio
+            </a>
+            <div class="navbar-nav ms-auto">
+                <button class="btn btn-outline-light rounded-pill me-2" id="themeToggle">
+                    <i class="fas fa-moon" id="themeIcon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="animated-background"></div>
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8">
+                    <h1 class="hero-title mb-4">
+                        Your Complete
+                        <span class="gradient-text">Creative Studio</span>
+                    </h1>
+                    <p class="hero-subtitle mb-5">
+                        Design certificates, create stunning posters, and manage your tasks — 
+                        all in one powerful, browser-based platform.
+                    </p>
+                </div>
+            </div>
+        </div>
+               
+    </section>
+
+    <!-- Main Modules -->
+    <section class="modules-section py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Certificate Generator -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="module-card certificate-card" data-module="certificate" data-glow="gold">
+                        <div class="card-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Certificate Generator</h3>
+                            <p>Create professional certificates with custom templates, fonts, and branding elements.</p>
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> 8 Built-in Templates</li>
+                                <li><i class="fas fa-check"></i> Custom Backgrounds & Logos</li>
+                                <li><i class="fas fa-check"></i> Signature Areas</li>
+                                <li><i class="fas fa-check"></i> PDF Export</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer">
+                            <button class="btn btn-primary btn-lg w-100 start-btn" onclick="openModule('certificate')">
+                                <i class="fas fa-rocket me-2"></i>
+                                Start Creating
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Magazine/Poster Maker -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="module-card poster-card" data-module="poster" data-glow="pink">
+                        <div class="card-icon">
+                            <i class="fas fa-images"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Magazine & Poster Maker</h3>
+                            <p>Design eye-catching magazines, posters, and social media content with drag-and-drop ease.</p>
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Drag & Drop Canvas</li>
+                                <li><i class="fas fa-check"></i> Multiple Size Formats</li>
+                                <li><i class="fas fa-check"></i> Rich Text Editing</li>
+                                <li><i class="fas fa-check"></i> Layer Management</li>
+                            </ul>
+                        </div>
+                                <div class="card-footer d-flex gap-2">
+                                    <button class="btn btn-primary btn-lg flex-fill start-btn" onclick="openModule('magazine', event)">
+                                        <i class="fas fa-paint-brush me-2"></i>
+                                        Magazine Maker
+                                    </button>
+                                    
+                                </div>
+                    </div>
+                </div>
+
+                <!-- To-Do List -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="module-card todo-card" data-module="todo">
+                        <div class="card-icon">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Task Manager</h3>
+                            <p>Stay organized with a powerful to-do list that helps you track priorities and deadlines.</p>
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Priority Tags</li>
+                                <li><i class="fas fa-check"></i> Due Date Reminders</li>
+                                <li><i class="fas fa-check"></i> Drag to Reorder</li>
+                                <li><i class="fas fa-check"></i> Progress Tracking</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer">
+                            <button class="btn btn-primary btn-lg w-100 start-btn" onclick="openModule('todo')">
+                                <i class="fas fa-list-check me-2"></i>
+                                Start Organizing
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Exam Seating Arrangement -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="module-card exam-card" data-module="exam-seating" data-glow="purple">
+                        <div class="card-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Exam Seating Arrangement</h3>
+                            <p>Automatically generate and manage exam seating maps with branch-aware seat assignments and printable layouts.</p>
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Auto seat assignment</li>
+                                <li><i class="fas fa-check"></i> Branch-aware coloring</li>
+                                <li><i class="fas fa-check"></i> Printable seating charts</li>
+                                <li><i class="fas fa-check"></i> CSV import/export</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer">
+                            <a class="btn btn-primary btn-lg w-100 start-btn" href="exam-seating/index.html" role="button">
+                                <i class="fas fa-map-pin me-2"></i>
+                                Open Seating Arrangement
+                            </a>
+                            <a class="btn btn-outline-primary btn-lg w-100 mt-2" href="exam-seating/index.html#export-csv" id="dashboardExportCSV">
+                                <i class="fas fa-file-csv me-2"></i>
+                                Export Seating CSV
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                    <!-- Activity Report Generator -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="module-card activity-card" data-module="activity" data-glow="blue">
+                            <div class="card-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="card-content">
+                                <h3>Activity Report Generator</h3>
+                                <p>Create structured activity reports,
+                                     summaries, and printable PDFs for events and projects.</p>
+                                <ul class="feature-list">
+                                    <li><i class="fas fa-check"></i> Template-driven reports</li>
+                                    <li><i class="fas fa-check"></i> CSV import/export</li>
+                                    <li><i class="fas fa-check"></i> PDF & Excel export</li>
+                                    <li><i class="fas fa-check"></i> Custom branding</li>
+                                </ul>
+                            </div>
+                            <div class="card-footer">
+                                <a class="btn btn-primary btn-lg w-100 start-btn" href="activity-report-generator/index.html" role="button">
+                                    <i class="fas fa-file-invoice me-2"></i>
+                                    Open Activity Tool
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                
+                    <!-- Mindmap Generator -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="module-card mindmap-card" data-module="mindmap" data-glow="blue">
+                            <div class="card-icon">
+                                <i class="fas fa-sitemap"></i>
+                            </div>
+                            <div class="card-content">
+                                <h3>Mindmap Generator</h3>
+                                <p>Create visual mind maps, exportable images, and structured outlines for brainstorming and planning.</p>
+                                <ul class="feature-list">
+                                    <li><i class="fas fa-check"></i> Drag & Drop Nodes</li>
+                                    <li><i class="fas fa-check"></i> Custom Themes & Colors</li>
+                                    <li><i class="fas fa-check"></i> Export PNG / SVG</li>
+                                    <li><i class="fas fa-check"></i> Autosave & Undo</li>
+                                </ul>
+                            </div>
+                            <div class="card-footer">
+                                <a class="btn btn-primary btn-lg w-100 start-btn" href="mindmap-generator/index.html" role="button">
+                                    <i class="fas fa-project-diagram me-2"></i>
+                                    Open Mindmap
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    <!-- Features Section -->
+    <section class="features-section py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center text-center mb-5">
+                <div class="col-lg-8">
+                    <h2 class="section-title">Why Choose Creative Studio?</h2>
+                    <p class="section-subtitle">Everything you need for creative work, right in your browser</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h4>No Installation</h4>
+                        <p>Works entirely in your browser. No downloads, no setup required.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4>Privacy First</h4>
+                        <p>All your data stays local. No server uploads, complete privacy protection.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h4>Responsive Design</h4>
+                        <p>Works perfectly on desktop, tablet, and mobile devices.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-download"></i>
+                        </div>
+                        <h4>Export Ready</h4>
+                        <p>Download your creations as high-quality PNG or PDF files.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; Team Tamasha Creative Studio.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+        <!-- Exam Seating Arrangement Modal -->
+        <div class="modal fade" id="seatingModal" tabindex="-1">
+            <div class="modal-dialog modal-xl modal-dialog-scrollable">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Exam Seating Arrangement</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <!-- Embedded seating arrangement UI -->
+                        <div id="examSeatingEmbed">
+                            <!-- Sidebar and main content from exam-seating/index.html will be rendered here by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bootstrap JS -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Custom JavaScript -->
+        <script src="js/main.js"></script>
+        <script>
+            // If user clicks Export CSV from dashboard, show a message on seating page to click the CSV button
+            if (window.location.hash === '#export-csv') {
+                window.addEventListener('DOMContentLoaded', function() {
+                    const info = document.createElement('div');
+                    info.className = 'alert alert-info mt-3';
+                    info.innerHTML = '<b>To export seating CSV:</b> Click the CSV button in the seating arrangement page.';
+                    document.body.prepend(info);
+                });
+            }
+        </script>
+        <!-- Exam Seating CSS -->
+        <link rel="stylesheet" href="exam-seating/css/exam-seating.css">
+        <!-- Exam Seating JS (module) -->
+        <script type="module">
+            import { S, el } from './exam-seating/js/exam-seating.js';
+            document.getElementById('openSeatingModal').addEventListener('click', function() {
+                const modal = new bootstrap.Modal(document.getElementById('seatingModal'));
+                modal.show();
+                if (!document.getElementById('examSeatingEmbed').hasChildNodes()) {
+                    fetch('exam-seating/index.html')
+                        .then(res => res.text())
+                        .then(html => {
+                            const tempDiv = document.createElement('div');
+                            tempDiv.innerHTML = html;
+                            const sidebar = tempDiv.querySelector('.sidebar');
+                            const main = tempDiv.querySelector('main');
+                            if (sidebar && main) {
+                                document.getElementById('examSeatingEmbed').appendChild(sidebar);
+                                document.getElementById('examSeatingEmbed').appendChild(main);
+                            }
+                        });
+                }
+            });
+        </script>
+</body>
+</html>
